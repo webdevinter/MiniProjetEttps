@@ -1,0 +1,7 @@
+{
+    "C_Cpp.errorSquiggles": "disabled",
+    "code-runner.executorMap": {
+        "c": "gcc $fullFileName -o $fileNameWithoutExt.exe && $dir\\$fileNameWithoutExt.exe"
+    },
+    "code-runner.runInTerminal": true
+}
